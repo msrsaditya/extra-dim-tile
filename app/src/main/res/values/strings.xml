@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Extra Dim Tile</string>
+    <string name="tile_label">Extra Dim</string>
+    <string name="dialog_title">Extra dim</string>
+    <string name="dimmer">Dimmer</string>
+    <string name="brighter">Brighter</string>
+    <string name="tile_needs_grant">Needs adb grant</string>
+    <string name="tile_write_failed">Write failed</string>
+    <string name="grant_needed">Grant WRITE_SECURE_SETTINGS with adb (see INSTALL.md)</string>
+    <string name="write_failed">Could not write Extra dim settings</string>
+</resources>

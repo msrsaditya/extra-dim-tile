@@ -1,0 +1,2 @@
+-keep,allowoptimization class com.simple.extradimtile.ExtraDimTileService { <init>(); }
+-keep,allowoptimization class com.simple.extradimtile.DimSliderActivity { <init>(); }
